@@ -42,8 +42,8 @@ jobs:
 
       - name: Commit & Push Changes
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "Muhammad Qasim"
+          git config user.email "afzalqasim30@gmail.com"
           git add -A assets README.md scripts/state.json
           if git diff --cached --quiet; then
             echo "No changes to commit"
